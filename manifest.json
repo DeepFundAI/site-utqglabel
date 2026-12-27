@@ -1,0 +1,17 @@
+{
+  "name": "UTQGLabel Local v1.0.1",
+  "short_name": "UTQGLabel",
+  "description": "100% browser-local US NHTSA 49 CFR §575.104 UTQG tire tread label, §574.5 13-char DOT TIN validator, Fig. 1 sidewall mold 1:1 DXF, local vector Code 128/EAN-13, DeviceCMYK PDF & 16-column batch CSV prepress tool.",
+  "author": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

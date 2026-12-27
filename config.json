@@ -1,0 +1,20 @@
+{
+  "appName": "UTQGLabel Local",
+  "version": "1.0.1",
+  "workId": "utqglabel-local",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "proUnlocked": false,
+  "freeCsvRowLimit": 100,
+  "plannedPricingAnchor": "Creem $29 Solo / $59 Tire Importer & Print-Shop Batch (Inactive — Free Local Preview)",
+  "copyrightNotice": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.",
+  "standards": [
+    "US NHTSA 49 CFR §575.104 — Uniform Tire Quality Grading (UTQG) Tread Labels (Figure 2 Part I & Verbatim Part II, Treadwear Multiples of 20, Traction AA/A/B/C, Temperature A/B/C)",
+    "US NHTSA 49 CFR §575.104(c)(1)-(2) — Fail-Closed Exemption Gate (Winter Snow, Temporary Spare, LT Light-Truck, Limited Production, and 10-12 in. Rim Diameter Tires)",
+    "US NHTSA 49 CFR §575.104(d)(1)(i)(A) Figure 1 — Sidewall Mold Engraving Drawing & 1:1 CNC AutoCAD R12 DXF (>= 5/32 in. / 3.97 mm Minimum Character Height)",
+    "US NHTSA 49 CFR §574.5 — 13-Character Modern DOT Tire Identification Number (TIN) Validation (Mandatory 3-Char Plant Code 2025-04-13+, Prohibits G/I/O/Q/S/Z, WW=01..52/53)",
+    "Pure Local Vector Barcodes (ISO/IEC 15417 Code 128-B & ISO/IEC 15420 EAN-13 with Strict Mod-10 Gate)",
+    "Native DeviceCMYK Vector PDF (1:1 ISO TrimBox/BleedBox with 1/8\" bleed & US Letter 2-Up/6-Up 1/16\" bleed / 3-Up 1/8\" bleed Press Sheets), 3-Layer Cutline SVG, AutoCAD R12 DXF & 16-Column Batch CSV"
+  ],
+  "regulatoryBoundaryNotice": "Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Not affiliated with, endorsed by, certified by, or approved by the US Department of Transportation (DOT) or National Highway Traffic Safety Administration (NHTSA). Generates 49 CFR §575.104 / §574.5 vector prepress files only — finished physical labels MUST be printed on permanent, non-easily-removable tread adhesive paper stock and affixed perpendicular to the tire tread circumference per 49 CFR §575.104. Does NOT replace NHTSA manufacturer plant registration, UTQG proving-ground testing, or legal counsel."
+}

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>UTQGLabel Local v1.0.1 — US NHTSA 49 CFR 575.104 UTQG &amp; 574.5 DOT TIN Prepress</title>
+  <meta name="description" content="100% browser-local US NHTSA 49 CFR 575.104 UTQG tire tread label, Figure 1 sidewall mold CAD DXF, and 49 CFR 574.5 13-character DOT TIN prepress studio with Code 128/EAN-13 vector barcodes and DeviceCMYK PDFs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://utqglabel.deepfundai.com/">
+  <link rel="manifest" href="./manifest.json">
+  <meta property="og:title" content="UTQGLabel Local v1.0.1 — US NHTSA 49 CFR 575.104 UTQG &amp; 574.5 Prepress">
+  <meta property="og:description" content="Zero-upload browser-local 49 CFR 575.104 UTQG tire tread paper label and Figure 1 sidewall mold studio with 13-char DOT TIN audit, vector Code 128/EAN-13 barcodes, DeviceCMYK PDFs, SVG, and R12 DXF.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://utqglabel.deepfundai.com/">
+  <meta property="og:image" content="https://utqglabel.deepfundai.com/assets/og-utqglabel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UTQGLabel Local v1.0.1 — US NHTSA 49 CFR 575.104 UTQG Prepress">
+  <meta name="twitter:description" content="Zero-upload 49 CFR 575.104 UTQG tread label &amp; Figure 1 sidewall mold DXF prepress: 13-char DOT TIN validation, Code 128/EAN-13 barcodes, and DeviceCMYK PDFs.">
+  <meta name="twitter:image" content="https://utqglabel.deepfundai.com/assets/og-utqglabel.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">49 CFR 575</span>
+        <div>
+          <span class="brand-title">UTQGLabel Local v1.0.1</span>
+          <span class="brand-sub">US NHTSA 49 CFR &sect;575.104 UTQG Tire Tread &amp; Sidewall Mold + &sect;574.5 DOT TIN &mdash; 100% Browser-Local DeviceCMYK</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary">
+        <a class="nav-pill active" href="./">UTQG Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV (16 Cols)</a>
+        <a class="nav-pill" href="./cfr-575-104-utqg-guide/">CFR 575.104 Guide</a>
+        <a class="nav-pill" id="about-open" href="#about-modal">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Prepress Tool (Free Local Preview &middot; salesEnabled: false) &middot; Not affiliated with, endorsed by, or approved by NHTSA or the U.S. DOT. Outputs 49 CFR &sect;575.104 / &sect;574.5 vector prepress files only; finished physical tread labels must be printed onto non-easily-removable adhesive tread stock and affixed perpendicular to the tire tread circumference.</div>
+
+    <section class="kpi-strip" aria-label="Regulatory Prepress Highlights">
+      <div class="kpi-card"><div class="kpi-label">Statutory Modalities</div><div class="kpi-val">5 Modes (4x6 / 4x3 / Split / Mold)</div></div>
+      <div class="kpi-card"><div class="kpi-label">DOT TIN &amp; Exemptions</div><div class="kpi-val">13-Char &sect;574.5 &middot; 5 Hard Gates</div></div>
+      <div class="kpi-card"><div class="kpi-label">Barcodes &amp; Color</div><div class="kpi-val">Code 128 / EAN-13 &middot; DeviceCMYK 0 RGB</div></div>
+      <div class="kpi-card"><div class="kpi-label">Press &amp; Mold Exports</div><div class="kpi-val">1:1 &amp; Multi-Up PDF &middot; SVG &middot; R12 DXF</div></div>
+    </section>
+
+    <div class="workbench">
+      <div class="col">
+        <section class="card">
+          <h2>1. Quick Presets, Modality &amp; Tire Classification</h2>
+          <div id="preset-bar" class="preset-bar mb-10" aria-label="UTQG Tire Label Presets"></div>
+          <div class="grid-3">
+            <div class="field">
+              <label for="label-mode">Statutory Label Modality</label>
+              <select id="label-mode">
+                <option value="tread_combined_4x6">4.00&quot; &times; 6.00&quot; Combined Tread Label (Part I + II &middot; 2-Up)</option>
+                <option value="tread_compact_4x3">4.00&quot; &times; 3.00&quot; Compact Narrow-Tread Label (6-Up)</option>
+                <option value="tread_split_part1">4.00&quot; &times; 2.50&quot; Split Part I Grades Label (6-Up)</option>
+                <option value="tread_split_part2">4.00&quot; &times; 2.50&quot; Split Part II Statutory Explanation (6-Up)</option>
+                <option value="sidewall_fig1_mold">6.00&quot; &times; 2.50&quot; Fig. 1 Sidewall Mold Drawing &amp; DXF (3-Up)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tire-class">Tire Class (&sect;575.104(c)(1) Scope)</label>
+              <select id="tire-class">
+                <option value="passenger_car">New Passenger Car Pneumatic Tire (UTQG Required)</option>
+                <option value="winter_snow">Deep-Tread Winter / Snow Tire (Exempt)</option>
+                <option value="temp_spare">T-Type / Space-Saver Temporary Spare (Exempt)</option>
+                <option value="lt_truck">LT / Light-Truck Commercial Tire (Exempt)</option>
+                <option value="limited_production">Limited-Production Tire &sect;575.104(c)(2) (Exempt)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="color-mode">Press / Thermal Ink Mode</label>
+              <select id="color-mode">
+                <option value="cmyk_red_accent">Dual-Color CMYK (Black + Safety Red Circle Highlight)</option>
+                <option value="mono_thermal">Monochrome Thermal (100% Process Black Only)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mode-panel" data-section="grades">
+            <h3>2. UTQG Quality Grades (&sect;575.104(d)(2) &middot; 20-Step Treadwear)</h3>
+            <div class="inline-action-row">
+              <div class="field">
+                <label for="treadwear">Treadwear Grade (Positive Multiple of 20, Range 20&ndash;1000)</label>
+                <input id="treadwear" type="text" value="520" inputmode="numeric" autocomplete="off">
+              </div>
+              <button type="button" class="btn btn-sm accent" id="btn-round-treadwear">Round Down to 20-Step</button>
+            </div>
+            <div class="grid-2 mt-8">
+              <div class="field">
+                <label for="traction">Traction Grade (Vector-Circled on Part I)</label>
+                <select id="traction">
+                  <option value="AA" selected>AA (Highest Wet Braking Traction)</option>
+                  <option value="A">A</option>
+                  <option value="B">B</option>
+                  <option value="C">C (Poor Wet Traction Warning Applies)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="temperature">Temperature Grade (Vector-Circled on Part I)</label>
+                <select id="temperature">
+                  <option value="A" selected>A (Highest Heat Resistance)</option>
+                  <option value="B">B</option>
+                  <option value="C">C (FMVSS 109 Minimum Baseline)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="mode-panel" data-section="tread">
+            <h3>3. Tire Identity &amp; 49 CFR &sect;574.5 DOT TIN</h3>
+            <div class="grid-2">
+              <div class="field">
+                <label for="brand-name">Brand / Marketer Name</label>
+                <input id="brand-name" type="text" value="APEX TIRE CO." autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="model-line">Tread Pattern / Model Line</label>
+                <input id="model-line" type="text" value="ROADMASTER AS-4" autocomplete="off">
+              </div>
+            </div>
+            <div class="grid-3 mt-8">
+              <div class="field">
+                <label for="tire-size">Tire Size Designation (Blocks R12 / LT / T / ST)</label>
+                <input id="tire-size" type="text" value="225/55R17" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="service-desc">Load Index &amp; Speed Rating</label>
+                <input id="service-desc" type="text" value="97V" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="sku-code">Internal SKU / Part Number</label>
+                <input id="sku-code" type="text" value="APX-2255517V" autocomplete="off">
+              </div>
+            </div>
+            <div class="grid-2 mt-8">
+              <div class="field">
+                <label for="tin-format">DOT TIN Format (&sect;574.5 Effective 2025-04-13)</label>
+                <select id="tin-format">
+                  <option value="modern_13" selected>Modern 13-Char TIN (3-Char Plant + 6-Char Size/Type + WWYY)</option>
+                  <option value="legacy_2char">Legacy 2-Char Plant New-Tire TIN (8&ndash;12 Chars, Pre-2025-W15 Historical Only)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="dot-tin">DOT TIN (No G / I / O / Q / S / Z; WW 01&ndash;52/53)</label>
+                <input id="dot-tin" type="text" value="DOT 1A9 X7K2B4 1626" autocomplete="off">
+              </div>
+            </div>
+            <div id="tin-status" class="tin-status" aria-live="polite">49 CFR &sect;574.5 13-character DOT TIN parser ready.</div>
+          </div>
+
+          <div class="mode-panel" data-section="barcode">
+            <h3>4. Pure-Local Vector Barcode (Code 128 / EAN-13 Mod-10)</h3>
+            <div class="grid-2">
+              <div class="field">
+                <label for="barcode-type">Vector Barcode Symbology</label>
+                <select id="barcode-type">
+                  <option value="code128" selected>Code 128 (Alphanumeric SKU / Warehouse Scan)</option>
+                  <option value="ean13">EAN-13 (13-Digit Retail GTIN &middot; Strict Mod-10)</option>
+                  <option value="none">None (Omit Barcode)</option>
+                </select>
+              </div>
+              <div class="inline-action-row" data-section="barcode_value">
+                <div class="field">
+                  <label for="barcode-value">Barcode Payload</label>
+                  <input id="barcode-value" type="text" value="APX-2255517V" autocomplete="off">
+                </div>
+                <button type="button" class="btn btn-sm accent" id="btn-fix-ean13">Fix EAN-13 Mod-10</button>
+              </div>
+            </div>
+            <span class="field-hint">Rendered as crisp native DeviceCMYK vector rectangles (zero bitmap fuzz). Bad EAN-13 check digits hard-block export unless explicitly fixed via the helper button.</span>
+          </div>
+
+          <div class="mode-panel" data-section="sidewall">
+            <h3>5. Figure 1 Sidewall Mold Engraving Spec (1:1 CAD DXF)</h3>
+            <div class="grid-3">
+              <div class="field">
+                <label for="sidewall-char-mm">Character Height mm (&ge; 3.97 mm / 5/32&quot;)</label>
+                <input id="sidewall-char-mm" type="text" list="sidewall-char-presets" value="5.0" inputmode="decimal" autocomplete="off">
+                <datalist id="sidewall-char-presets">
+                  <option value="4.0"></option>
+                  <option value="5.0"></option>
+                  <option value="6.5"></option>
+                </datalist>
+              </div>
+              <div class="field">
+                <label for="sidewall-layout">Mold Lettering Layout</label>
+                <select id="sidewall-layout">
+                  <option value="single_line" selected>Single Line (TREADWEAR ... TRACTION ... TEMPERATURE ...)</option>
+                  <option value="stacked_3">Stacked 3-Line Block (Compact Arc Zone)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="sidewall-section-mm">Tire Max Section Width (mm)</label>
+                <input id="sidewall-section-mm" type="text" value="225" inputmode="numeric" autocomplete="off">
+              </div>
+            </div>
+            <span class="field-hint">49 CFR &sect;575.104 Figure 1 requires molded sidewall characters at least 5/32&quot; (3.97 mm) high between maximum section width and shoulder. Values below 3.97 mm hard-block export.</span>
+          </div>
+
+          <div class="mode-panel">
+            <h3>6. Prepress Bleed &amp; Cutline Options</h3>
+            <div class="check-row">
+              <label><input id="include-bleed" type="checkbox" checked> Include press bleed &amp; non-overlapping crop marks (honest Multi-Up clearance)</label>
+              <label><input id="include-cutline" type="checkbox" checked> Include vector cutline layer (SVG preview &amp; export)</label>
+            </div>
+            <span class="field-hint">1:1 DeviceCMYK PDF embeds ISO /TrimBox &amp; /BleedBox (0 RGB, 100% Tz). US Letter Multi-Up imposes 2-Up (4&quot;&times;6&quot;), 6-Up (4&quot;&times;3&quot; / 4&quot;&times;2.5&quot;), or 3-Up (6&quot;&times;2.5&quot;) with zero overlapping crop marks.</span>
+          </div>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="card">
+          <h2>Live Statutory Audit &amp; 1:1 Vector Prepress Preview</h2>
+          <div id="spec-summary" class="spec-summary" aria-live="polite"></div>
+          <div id="math-summary" class="math-summary" aria-live="polite"></div>
+          <div id="validation-panel" class="gate-box ok mb-10" aria-live="polite">Checking 49 CFR &sect;575.104 UTQG, &sect;574.5 DOT TIN, and barcode compliance...</div>
+
+          <div class="svg-frame" id="svg-preview" aria-label="1:1 Vector UTQG Tire Label Preview"></div>
+
+          <div class="export-grid">
+            <button type="button" class="btn primary" id="btn-export-pdf-1up">Download 1:1 DeviceCMYK PDF</button>
+            <button type="button" class="btn primary" id="btn-export-pdf-sheet">Download Multi-Up Letter PDF</button>
+            <button type="button" class="btn accent" id="btn-export-svg">Download Layered Cutline SVG</button>
+            <button type="button" class="btn accent" id="btn-export-dxf">Download CAD DXF (R12)</button>
+            <button type="button" class="btn" id="btn-export-json">Export Validated State JSON</button>
+            <button type="button" class="btn" id="btn-import-json">Import State JSON</button>
+          </div>
+          <input id="json-file-input" type="file" accept=".json,application/json" class="hidden">
+          <div class="status-line" id="export-status">100% browser-local execution (CSP connect-src 'none'). Zero copyright or disclaimer text ever enters exported PDF, SVG, or DXF label artwork.</div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-bar">
+    <div><strong>UTQGLabel Local v1.0.1</strong> &middot; 100% Browser-Local Zero-Upload DeviceCMYK Prepress &middot; <a href="#about-modal">About &amp; Copyright</a></div>
+    <div class="footer-copyright">&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.</div>
+    <div class="footer-disclaimer">Physical Tread Label &amp; Regulatory Disclaimer: Provides 49 CFR &sect;575.104 / &sect;574.5 vector prepress files only. Finished physical tread labels must be printed onto non-easily-removable adhesive tread stock and affixed perpendicular to the tread circumference. Not affiliated with NHTSA or U.S. DOT.</div>
+  </footer>
+
+  <div id="about-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="about-modal-title">About UTQGLabel Local v1.0.1 &amp; Copyright</h2>
+        <a class="btn btn-sm" id="about-close" href="#top">Close</a>
+      </div>
+      <div class="modal-body">
+        <p><strong>&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved.</strong> Unauthorized mirroring, scraping, or redistribution is prohibited.</p>
+        <p>UTQGLabel Local runs 100% offline inside your browser (<span class="inline-code">CSP connect-src 'none'</span>, zero cookies, zero external libraries). Generates native DeviceCMYK PDFs (0 RGB, 100% Tz), pure-local Code 128 &amp; EAN-13 vector barcodes, layered SVGs, and ASCII R12 CAD DXF files.</p>
+        <p>Independent prepress utility only &mdash; not affiliated with NHTSA or U.S. DOT. Finished physical tread labels must be printed onto non-easily-removable tread adhesive stock and affixed perpendicular to the tire tread circumference per 49 CFR &sect;575.104(d)(1)(i)(B).</p>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="./js/app.mjs"></script>
+</body>
+</html>

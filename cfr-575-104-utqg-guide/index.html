@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>US NHTSA 49 CFR 575.104 UTQG &amp; 574.5 DOT TIN Guide — UTQGLabel Local v1.0.1</title>
+  <meta name="description" content="Primary-source statutory prepress guide for US NHTSA 49 CFR 575.104 Uniform Tire Quality Grading (UTQG) tread paper labels, Figure 1 sidewall mold engraving, 5 exemptions, and 49 CFR 574.5 13-character DOT TINs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://utqglabel.deepfundai.com/cfr-575-104-utqg-guide/">
+  <meta property="og:title" content="US NHTSA 49 CFR 575.104 UTQG &amp; 574.5 DOT TIN Guide — UTQGLabel Local v1.0.1">
+  <meta property="og:description" content="Clause-by-clause reference for 49 CFR 575.104 Figure 1 &amp; Figure 2 verbatim wording, 5 statutory exemptions, 20-step treadwear, 13-char DOT TIN rules, and DeviceCMYK / R12 DXF prepress.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://utqglabel.deepfundai.com/cfr-575-104-utqg-guide/">
+  <meta property="og:image" content="https://utqglabel.deepfundai.com/assets/og-utqglabel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="US NHTSA 49 CFR 575.104 UTQG Guide — UTQGLabel Local v1.0.1">
+  <meta name="twitter:description" content="Offline reference for 49 CFR 575.104 UTQG tread labels, Figure 1 sidewall mold DXF, 574.5 13-char DOT TINs, and DeviceCMYK prepress.">
+  <meta name="twitter:image" content="https://utqglabel.deepfundai.com/assets/og-utqglabel.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">49 CFR 575</span>
+        <div>
+          <span class="brand-title">UTQGLabel Local v1.0.1</span>
+          <span class="brand-sub">US NHTSA 49 CFR &sect;575.104 UTQG &amp; &sect;574.5 DOT TIN Statutory Prepress Guide</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary">
+        <a class="nav-pill" href="../">UTQG Workbench</a>
+        <a class="nav-pill" href="../batch-csv/">Batch CSV (16 Cols)</a>
+        <a class="nav-pill active" href="./">CFR 575.104 Guide</a>
+        <a class="nav-pill" id="about-open" href="#about-modal">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Prepress Utility (Free Local Preview &middot; salesEnabled: false) &middot; Not affiliated with, endorsed by, or approved by NHTSA or the U.S. DOT. Outputs 49 CFR &sect;575.104 / &sect;574.5 vector prepress files only; finished physical tread labels must be printed onto non-easily-removable adhesive tread stock and affixed perpendicular to the tread circumference (not legal advice).</div>
+
+    <section class="hero-banner">
+      <h1>US NHTSA 49 CFR &sect;575.104 UTQG &amp; &sect;574.5 DOT TIN Prepress Guide</h1>
+      <p>Primary-source statutory breakdown for U.S. passenger-car tire importers, private-brand marketers, and thermal label converters covering all 5 UTQG label &amp; mold modalities, the 5 statutory exemptions, verbatim Figure 2 Part II text, mandatory 13-character DOT TINs, and DeviceCMYK / R12 DXF prepress.</p>
+      <div class="badge-row">
+        <span class="badge">49 CFR &sect;575.104 Fig. 1 &amp; Fig. 2</span>
+        <span class="badge">49 CFR &sect;574.5 13-Char DOT TIN</span>
+        <span class="badge">Sidewall Mold &ge; 3.97 mm (5/32&quot;)</span>
+        <span class="badge">DeviceCMYK 0 RGB &middot; Code 128 &amp; EAN-13</span>
+      </div>
+    </section>
+
+    <section class="card mb-14">
+      <h2>1. All 5 Statutory Prepress Modalities &amp; Hard Compliance Gates</h2>
+      <p class="muted-txt">Every exported label enforces its governing eCFR clause, trim geometry, verbatim Figure 2 text, and fail-closed rule gates before generating vector output:</p>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th>Modality</th><th>Governing Citation</th><th>Exact Trim &amp; Sheet</th><th>Ink / Output</th><th>Key Hard Gate</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Combined Tread Label (4&quot;&times;6&quot;)</strong></td><td><span class="inline-code">49 CFR &sect;575.104 Fig. 2</span></td><td>4.00&quot; &times; 6.00&quot; (2-Up Letter)</td><td>Mono Thermal or CMYK + Red Circle</td><td>Full brand/size/service/DOT TIN header + Part I vector-circled grades + complete verbatim Part II + optional Code 128 or EAN-13 barcode.</td></tr>
+            <tr><td><strong>Compact Narrow-Tread (4&quot;&times;3&quot;)</strong></td><td><span class="inline-code">49 CFR &sect;575.104 Fig. 2</span></td><td>4.00&quot; &times; 3.00&quot; (6-Up Letter)</td><td>Mono Thermal or CMYK + Red Circle</td><td>Dual-column narrow-tread layout keeping verbatim Part II body typography at or above 5.2 pt with zero clipping or overlap.</td></tr>
+            <tr><td><strong>Split Part I Main Label</strong></td><td><span class="inline-code">49 CFR &sect;575.104(d)(1)(i)(B)</span></td><td>4.00&quot; &times; 2.50&quot; (6-Up Letter)</td><td>Mono Thermal or CMYK + Red Circle</td><td>Displays DOT QUALITY GRADES with vector circling, mandatory pointer <span class="inline-code">See EXPLANATION OF DOT QUALITY GRADES</span>, and within-1-inch placement note.</td></tr>
+            <tr><td><strong>Split Part II Explanation Label</strong></td><td><span class="inline-code">49 CFR &sect;575.104 Fig. 2 Part II</span></td><td>4.00&quot; &times; 2.50&quot; (6-Up Letter)</td><td>Mono Thermal or CMYK</td><td>Standalone <span class="inline-code">EXPLANATION OF DOT QUALITY GRADES</span> with exact 3-paragraph statutory text; blocks extraneous rating/barcode dirty columns in Batch CSV.</td></tr>
+            <tr><td><strong>Sidewall Fig. 1 Mold Blueprint</strong></td><td><span class="inline-code">49 CFR &sect;575.104 Fig. 1</span></td><td>6.00&quot; &times; 2.50&quot; (3-Up Letter + 1:1 DXF)</td><td>Engineering Drawing &amp; ASCII R12 DXF</td><td>Hard-blocks character height below <span class="inline-code">3.97 mm (5/32&quot;)</span>; supports <span class="inline-code">4.0 / 5.0 / 6.5 mm</span>, single-line or stacked-3 layout, and max-section-width to shoulder datum ruler.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card mb-14">
+      <h2>2. Statutory Exemptions (&sect;575.104(c)(1)), Grading Rules &amp; 13-Char DOT TIN (&sect;574.5)</h2>
+      <div class="grid-2">
+        <div class="sub-card">
+          <h3>5 Statutory Exemptions &amp; Three-Grade Audit (&sect;575.104)</h3>
+          <ul>
+            <li><strong>5 Hard-Blocked Exempt Classes</strong>: UTQG applies only to new passenger-car pneumatic tires. Deep-tread winter/snow tires, T-type/space-saver temporary spares, LT light-truck tires, tires with nominal rim diameter 12 inches or less (<span class="inline-code">R12</span> or smaller), and limited-production tires (<span class="inline-code">&sect;575.104(c)(2)</span>) are fail-closed blocked from UTQG export.</li>
+            <li><strong>Treadwear</strong>: Positive multiple of <span class="inline-code">20</span> from <span class="inline-code">20</span> to <span class="inline-code">1000</span>. Non-multiples hard-block export (no silent rounding; use the explicit Workbench helper button).</li>
+            <li><strong>Traction &amp; Temperature</strong>: Traction is locked to <span class="inline-code">AA | A | B | C</span> and Temperature to <span class="inline-code">A | B | C</span>, rendered with a precision vector solid ellipse/circle around the assigned grade on Part I.</li>
+          </ul>
+        </div>
+        <div class="sub-card">
+          <h3>Mandatory 13-Character DOT TIN (&sect;574.5, Effective 2025-04-13)</h3>
+          <ul>
+            <li>Accepts input with or without a leading <span class="inline-code">DOT</span> prefix (spaced or unspaced); supports <span class="inline-code">modern_13</span> (3-character Plant Code + 6-character Size/Type Code + 4-digit <span class="inline-code">WWYY</span> date code) and <span class="inline-code">legacy_2char</span> (historical 2-character plant-code new-tire TIN, 8&ndash;12 characters, hard-blocked from <span class="inline-code">2025-W15</span> / April 13, 2025 onward). Retreaded tires use 7-character <span class="inline-code">&sect;574.5</span> TINs and fall outside the <span class="inline-code">&sect;575.104</span> new passenger-car tire UTQG scope.</li>
+            <li>Strictly rejects the 6 NHTSA-excluded characters <span class="inline-code">G</span>, <span class="inline-code">I</span>, <span class="inline-code">O</span>, <span class="inline-code">Q</span>, <span class="inline-code">S</span>, and <span class="inline-code">Z</span> anywhere in the TIN body.</li>
+            <li>Enforces valid production week <span class="inline-code">WW = 01..52/53</span> (exact Sunday-to-Saturday <span class="inline-code">&sect;574.5(d)</span> calendar-week count; accepts <span class="inline-code">WW = 53</span> only in 53-week years) and two-digit year <span class="inline-code">YY = 00..99</span>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card mb-14">
+      <h2>3. Verbatim 49 CFR &sect;575.104 Figure 2 Part II Statutory Text</h2>
+      <p class="muted-txt">UTQGLabel Local locks the exact public-domain eCFR wording below into all Combined, Compact, and Split Part II exports with zero truncation or paraphrasing:</p>
+      <div class="verbatim-box">
+        <p><strong>Header:</strong> All Passenger Car Tires Must Conform to Federal Safety Requirements in Addition to These Grades</p>
+        <p><strong>TREADWEAR:</strong> The treadwear grade is a comparative rating based on the wear rate of the tire when tested under controlled conditions on a specified government test course. For example, a tire graded 150 would wear one and one-half (1 1/2) times as well on the government course as a tire graded 100. The relative performance of tires depends upon the actual conditions of their use, however, and may depart significantly from the norm due to variations in driving habits, service practices and differences in road characteristics and climate.</p>
+        <p><strong>TRACTION:</strong> The traction grades, from highest to lowest, are AA, A, B, and C. Those grades represent the tire&#39;s ability to stop on wet pavement as measured under controlled conditions on specified government test surfaces of asphalt and concrete. A tire marked C may have poor traction performance. Warning: The traction grade assigned to this tire is based on straight-ahead braking traction tests, and does not include acceleration, cornering, hydroplaning, or peak traction characteristics.</p>
+        <p><strong>TEMPERATURE:</strong> The temperature grades are A (the highest), B, and C, representing the tire&#39;s resistance to the generation of heat and its ability to dissipate heat when tested under controlled conditions on a specified indoor laboratory test wheel. Sustained high temperature can cause the material of the tire to degenerate and reduce tire life, and excessive temperature can lead to sudden tire failure. The grade C corresponds to a level of performance which all passenger car tires must meet under the Federal Motor Vehicle Safety Standard No. 109. Grades B and A represent higher levels of performance on the laboratory test wheel than the minimum required by law. Warning: The temperature grade for this tire is established for a tire that is properly inflated and not overloaded. Excessive speed, underinflation, or excessive loading, either separately or in combination, can cause heat buildup and possible tire failure.</p>
+      </div>
+    </section>
+
+    <section class="card mb-14">
+      <h2>4. DeviceCMYK Palette, Vector Barcodes &amp; Clean-Artwork Isolation</h2>
+      <div class="table-scroll mb-10">
+        <table class="data-table">
+          <thead><tr><th>Prepress Ink</th><th>Native DeviceCMYK</th><th>Regulated Usage</th></tr></thead>
+          <tbody>
+            <tr><td><span class="swatch swatch-black"></span><strong>Process Black</strong></td><td><span class="inline-code">CMYK(0, 0, 0, 100)</span></td><td>All statutory text, rules, Code 128 &amp; EAN-13 bars, and monochrome thermal-roll output.</td></tr>
+            <tr><td><span class="swatch swatch-white"></span><strong>Paper / Knock-Out White</strong></td><td><span class="inline-code">CMYK(0, 0, 0, 0)</span></td><td>Tread-label paper field, quiet zones around barcodes, and reverse header typography.</td></tr>
+            <tr><td><span class="swatch swatch-red"></span><strong>Safety Red Accent (Optional)</strong></td><td><span class="inline-code">CMYK(0, 92, 88, 0)</span></td><td>Optional dual-color traction/temperature grade highlight ellipses and mold warning callouts.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="info-box"><strong>Prepress &amp; Clean-Artwork Guarantee:</strong> All PDFs emit pure <span class="inline-code">DeviceCMYK</span> (<span class="inline-code">0</span> RGB), <span class="inline-code">100% Tz</span>, full WinAnsi <span class="inline-code">0x80&ndash;0xFF</span> Helvetica/Bold AFM width metrics, ISO <span class="inline-code">/TrimBox</span> &amp; <span class="inline-code">/BleedBox</span>, and zero overlapping crop marks across 1:1 and US Letter Multi-Up sheets. Pure-local vector Code 128 and strict Mod-10 EAN-13 barcodes render crisp bars without raster blurring. Exported PDF, SVG, and ASCII R12 DXF artwork contains <strong>zero</strong> brand logos, URLs, copyright notices, or disclaimers.</div>
+      <div class="alert-box"><strong>Physical Tread Label &amp; Application Responsibility (<span class="inline-code">49 CFR &sect;575.104(d)(1)(i)(B)</span>):</strong> UTQGLabel Local generates digital vector prepress files only. The tire manufacturer, importer, or brand owner remains solely responsible for printing finished physical paper tread labels onto non-easily-removable tire-tread adhesive stock and affixing them perpendicular to the tire tread circumference (with Split Part I and Part II placed within 1 inch of each other when split).</div>
+      <div class="preset-bar mt-12">
+        <a class="btn primary" href="../">Open UTQG Prepress Workbench</a>
+        <a class="btn accent" href="../batch-csv/">Open 16-Column Batch CSV Studio</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>DeepFundAI Local Compliance Prepress Suite</h2>
+      <p class="muted-txt">Companion 100% browser-local regulatory prepress utilities (zero uploads, strict CSP):</p>
+      <div class="grid-3">
+        <a class="suite-item" href="https://hullcapplate.deepfundai.com/" target="_blank" rel="noopener noreferrer"><strong>HullCapPlate Local</strong><span class="suite-reg">USCG 33 CFR Part 183</span><p>Monohull boat capacity plate horsepower calculator, laser R12 DXF &amp; DeviceCMYK prepress.</p></a>
+        <a class="suite-item" href="https://batlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer"><strong>BatLabel Local</strong><span class="suite-reg">IATA DGR 2026 &amp; 49 CFR 173.185</span><p>Lithium &amp; sodium-ion battery shipping marks, Class 9A labels &amp; offline DeviceCMYK PDFs.</p></a>
+        <a class="suite-item" href="https://kwhlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer"><strong>KwhLabel Local</strong><span class="suite-reg">US FTC 16 CFR Part 305</span><p>EnergyGuide &amp; Lighting Facts native DeviceCMYK vector labels and offline batch CSV.</p></a>
+        <a class="suite-item" href="https://hazlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer"><strong>HazLabel Local</strong><span class="suite-reg">US OSHA HazCom 2024 &middot; 29 CFR 1910.1200</span><p>Workplace chemical GHS hazard labels, small-container prepress &amp; offline DeviceCMYK PDFs.</p></a>
+        <a class="suite-item" href="https://clplabel.deepfundai.com/" target="_blank" rel="noopener noreferrer"><strong>CLPLabel Local</strong><span class="suite-reg">EU CLP 1272/2008 &amp; UFI Base-31</span><p>European hazard classification labels, GHS pictograms &amp; small-pack exemptions.</p></a>
+        <a class="suite-item" href="https://coinwarnlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer"><strong>CoinWarnLabel Local</strong><span class="suite-reg">US CPSC Reese&#39;s Law &middot; 16 CFR Part 1263</span><p>Button cell &amp; coin battery packaging warnings, 8-tier PDP typography &amp; CMYK PDFs.</p></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div><strong>UTQGLabel Local v1.0.1</strong> &middot; 100% Browser-Local Zero-Upload DeviceCMYK Prepress (Zero Cookies, Strict CSP) &middot; <a href="#about-modal">About &amp; Copyright</a></div>
+    <div class="footer-copyright">&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.</div>
+    <div class="footer-disclaimer">Physical Tread Label &amp; Regulatory Disclaimer: Summarizes public-domain US NHTSA 49 CFR &sect;575.104 (UTQG) and &sect;574.5 (DOT TIN). Not affiliated with NHTSA or U.S. DOT. Vector prepress aid only; finished physical tread labels must be printed onto non-easily-removable adhesive tread stock and affixed perpendicular to the tread circumference (not legal advice).</div>
+  </footer>
+
+  <div id="about-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="about-modal-title">About UTQGLabel Local v1.0.1 &amp; Copyright</h2>
+        <a class="btn btn-sm" id="about-close" href="#top">Close</a>
+      </div>
+      <div class="modal-body">
+        <p><strong>&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved.</strong> Unauthorized mirroring, scraping, or redistribution is prohibited.</p>
+        <p>UTQGLabel Local is a 100% browser-local prepress tool (<span class="inline-code">CSP connect-src 'none'</span>) generating DeviceCMYK PDFs, pure-local Code 128 &amp; EAN-13 vector barcodes, layered cutline SVGs, and ASCII R12 CAD DXF files with zero cloud uploads.</p>
+        <p>Independent utility only &mdash; not affiliated with NHTSA or U.S. DOT. Finished physical tread labels must be printed onto non-easily-removable adhesive tread stock and affixed perpendicular to the tire tread circumference.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
